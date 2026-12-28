@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.local
+**/secrets.json
+**/*-firebase-adminsdk-*.json
+**/service-account*.json
+**/credentials.json
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Backend
+**/bin/
+**/obj/
+**/TestResults/
+**/*.user
+**/*.suo
+.vs/
+
+# Logs
+*.log
+npm-debug.log*
