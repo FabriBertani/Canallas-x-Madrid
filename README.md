@@ -1,4 +1,4 @@
-![](frontend/public/android-chrome-192x192.png)
+![](Assets/canallas-x-madrid_header.jpeg)
 
 # Canallas x Madrid
 
