@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/.env
+.env
+.env.*
+!**/.env.example
+**/*-firebase-adminsdk-*.json
+**/service-account*.json
+**/credentials.json
+node_modules/
+**/TestResults/
+**/*.user
+**/*.suo
